@@ -1,0 +1,41 @@
+{
+    "name": "libbasis",
+    "version": "1.0.0",
+    "description": "Basis Universal decoder (KTX2, .basis)",
+    "filters": [
+        "basisdec"
+    ],
+    "help": "This filter decodes Basis Universal textures - KTX2 files holding ETC1S, UASTC, ASTC, XUASTC or XUBC7 data, and .basis files - with Binomial's transcoder. It outputs the full-resolution picture of the first layer and face, alpha dropped; HDR textures are shown as an image viewer does at exposure 0: linear values clamped to [0, 1] and encoded with the sRGB curve.",
+    "support": [
+        "image"
+    ],
+    "sources": "https://github.com/Bevara/libbasis",
+    "projects": [
+        "gpac",
+        "basis_universal"
+    ],
+    "filter_source": {
+        "basisdec": "dec_basis.c"
+    },
+    "extension": {
+        "ktx2": "img",
+        "basis": "img"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "Basis Universal, Apache-2.0 reference transcoder published by Binomial; ETC1, ASTC and BC7 are royalty-free block formats (ASTC under Arm's royalty-free licence)",
+        "checked": "2026-12-15"
+    }
+}
